@@ -1,0 +1,3 @@
+The Handmade Heart is a web application created to showcase my HTML and CSS development skills. The project focuses on designing a visually appealing and responsive interface for a handmade products platform. It demonstrates the use of modern layout techniques, styling, and structured web design to create an engaging user experience.
+
+The application includes sections for displaying handmade items, product details, and attractive UI components. Through this project, I practiced responsive design, clean layouts, color styling, and basic front-end development concepts, highlighting my ability to build creative and user-friendly web pages using HTML and CSS.
