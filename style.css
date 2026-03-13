@@ -1,0 +1,258 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe6f0, #e6f7ff, #fff0e6);
+    color: #444;
+}
+
+/* HEADER */
+header {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 2rem;
+    color: #ff6fa5;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff6fa5;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
+        url('https://images.unsplash.com/1519681393784-d120267933ba?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.banner h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    color: #ff6fa5;
+}
+
+.banner p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* OFFER BADGE */
+.offer {
+    margin-top: 20px;
+    background: #ffecf4;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: #ff3f8e;
+    font-weight: bold;
+}
+
+/* ANIMATION */
+.animated-text {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #ffb6c1;
+    }
+    to {
+        text-shadow: 0 0 20px #ff69b4;
+    }
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 40px;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.2rem;
+    color: #ff6fa5;
+    font-family: 'Pacifico', cursive;
+}
+
+/* CARDS */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #ff6fa5;
+    margin-bottom: 10px;
+}
+
+.card ul {
+    list-style: circle;
+    padding-left: 20px;
+}
+
+/* INTRO / INFO BOX */
+.intro {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.intro p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* PRICE TAG */
+.price {
+    background: #ffecf4;
+    padding: 5px 10px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ff3f8e;
+}
+
+/* CONTACT BOX / FORM */
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.contact-box p {
+    margin: 10px 0;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* FOOTER */
+footer {
+    background: #ffecf4;
+    text-align: center;
+    padding: 20px;
+    color: #555;
+}
+
+/* FLOATING TEXT */
+.floating-text {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #fff0f5;
+    padding: 10px 20px;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    color: #ff6fa5;
+    font-family: 'Pacifico', cursive;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp:hover {
+    background: #1ebc59;
+}
+.item-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.customization ul li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+}
